@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Crawlora Podcast Gold Rush Index: the discoverable head of Apple Podcasts"
+abstract: >-
+  Apple Podcasts charts (1,800 top shows across 19 genres) plus a keyword-search sample
+  (~2,096 shows) for the US, June 2026, with each show's episode count and last-activity
+  date. Shows that the discoverable head is a survivors' club — the median findable show has
+  ~250 episodes and only ~9% have gone quiet — while ~44% of the ~4.7M podcasts that exist
+  never reach episode 3. Discovery surfaces survivors; the real graveyard is invisible to it.
+type: dataset
+authors:
+  - name: "Crawlora"
+    website: "https://crawlora.net"
+version: "1.0.0"
+date-released: "2026-06-20"
+license: CC-BY-4.0
+url: "https://crawlora.net/blog/podcast-gold-rush-2026"
+repository-code: "https://github.com/Crawlora-org/podcast-gold-rush-data"
+keywords:
+  - podcasts
+  - podfade
+  - podcast statistics
+  - survivorship bias
+  - Apple Podcasts
+  - podcast discovery
