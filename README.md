@@ -3,7 +3,7 @@
 The **discoverable head** of Apple Podcasts (US, June 2026): the top charts and a broad
 keyword-search sample, with each show's episode count and last-activity date. It is the dataset
 behind the Crawlora study
-[**The Podcast Gold Rush and the Graveyard You Can't See**](https://crawlora.net/blog/podcast-gold-rush-2026).
+[**The Podcast Gold Rush and the Graveyard You Can't See**](https://crawlora.net/blog/podcast-gold-rush-2026?utm_source=github&utm_medium=referral&utm_campaign=podcast-gold-rush-2026).
 
 The point of the dataset is a methodological one: **a discovery surface (charts, search) is a
 survivor filter.** It ranks by popularity/relevance, so it shows shows that *kept going* — the
@@ -42,7 +42,7 @@ archive is returned** (see caveats) and `launch_estimated`.
 
 Apple Podcasts top-charts for each of 19 genres (~100 each → 1,800 unique "winners") and a
 keyword-search sample (~24 generic terms → 2,096 shows), pulled via
-[Crawlora's Apple Podcasts API](https://crawlora.net/docs/apple-podcasts) for the US in June 2026.
+[Crawlora's Apple Podcasts API](https://crawlora.net/docs/apple-podcasts?utm_source=github&utm_medium=referral&utm_campaign=podcast-gold-rush-2026) for the US in June 2026.
 Per show we read the current episode count (`track_count`) and last-activity date (`release_date`).
 
 ## Caveats
@@ -73,5 +73,5 @@ show names, genres, episode counts, and dates only.
 ## License
 
 Data is licensed **CC BY 4.0** — free to use, share and adapt with attribution to **Crawlora**
-(https://crawlora.net). See [`LICENSE`](LICENSE). Generated with Crawlora's
-[Apple Podcasts API](https://crawlora.net/docs/apple-podcasts).
+([https://crawlora.net](https://crawlora.net?utm_source=github&utm_medium=referral&utm_campaign=podcast-gold-rush-2026)). See [`LICENSE`](LICENSE). Generated with Crawlora's
+[Apple Podcasts API](https://crawlora.net/docs/apple-podcasts?utm_source=github&utm_medium=referral&utm_campaign=podcast-gold-rush-2026).
